@@ -1,0 +1,19 @@
+{
+  "name": "dimas/buat_library_composer",
+  "description": "belajar membuat library di composer",
+  "type": "library",
+  "autoload": {
+    "psr-4": {
+      "BuatLibraryComposer\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Dimas Aditia Saputra",
+      "email": "dimasaditiasaputra122@gmail.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.0"
+  }
+}
